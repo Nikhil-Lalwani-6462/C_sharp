@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Overide")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de45f7e8941a9e9809876c213a5790cbc154ab1a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8684ce5f71f87c7745c20211d1adbaca74f1c56d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Overide")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Overide")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
