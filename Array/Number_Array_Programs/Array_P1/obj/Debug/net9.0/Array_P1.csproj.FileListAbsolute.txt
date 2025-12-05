@@ -1,0 +1,15 @@
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\bin\Debug\net9.0\Array_P1.exe
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\bin\Debug\net9.0\Array_P1.deps.json
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\bin\Debug\net9.0\Array_P1.runtimeconfig.json
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\bin\Debug\net9.0\Array_P1.dll
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\bin\Debug\net9.0\Array_P1.pdb
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.GeneratedMSBuildEditorConfig.editorconfig
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.AssemblyInfoInputs.cache
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.AssemblyInfo.cs
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.csproj.CoreCompileInputs.cache
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.sourcelink.json
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.dll
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\refint\Array_P1.dll
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.pdb
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\Array_P1.genruntimeconfig.cache
+F:\MCA\Sem-4\C_Sharp\Array\Number_Array_Programs\Array_P1\obj\Debug\net9.0\ref\Array_P1.dll
